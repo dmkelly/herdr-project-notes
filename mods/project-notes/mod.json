@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "Project notes",
+  "palette": [
+    { "title": "Toggle project notes", "command": "project-notes.toggle", "words": "markdown notes scratchpad" }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "mod:project-notes": { "cmd-w": "project-notes.close" },
+  "mod:project-notes > Input": { "cmd-w": "project-notes.close" }
+}
